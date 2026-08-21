@@ -1,0 +1,13 @@
+# Test edilen sürümler (Python 3.13, 21 Ağustos 2026)
+# Web arayüzü + veri analizi
+streamlit==1.62.0
+pandas==3.0.5
+scikit-learn==1.9.0
+matplotlib==3.11.1
+
+# Model çıkarımı (demo sekmesi) ve fine-tuning (train.py)
+torch==2.13.0
+transformers==5.15.1
+datasets==5.0.1
+sentencepiece==0.2.2
+accelerate==1.14.0

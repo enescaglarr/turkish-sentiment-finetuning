@@ -1,0 +1,14 @@
+{
+  "_note": "Deneylerin Google Colab A100 uzerindeki orijinal kosusundan alinan test sonuclari. `python train.py` calistirildiginda bu dosya guncellenir.",
+  "experiments": [
+    {"architecture": "Encoder (BERTurk)",  "model": "dbmdz/bert-base-turkish-cased",     "experiment": "Exp1", "lr": 2e-05, "epochs": 3, "batch_size": 16, "weight_decay": 0.0,  "test_f1": 0.9395, "test_accuracy": 0.9393},
+    {"architecture": "Encoder (BERTurk)",  "model": "dbmdz/bert-base-turkish-cased",     "experiment": "Exp2", "lr": 1e-05, "epochs": 5, "batch_size": 16, "weight_decay": 0.01, "test_f1": 0.9279, "test_accuracy": 0.9287},
+    {"architecture": "Encoder (BERTurk)",  "model": "dbmdz/bert-base-turkish-cased",     "experiment": "Exp3", "lr": 3e-05, "epochs": 3, "batch_size": 32, "weight_decay": 0.0,  "test_f1": 0.9356, "test_accuracy": 0.9350},
+    {"architecture": "Decoder (GPT-2)",    "model": "ytu-ce-cosmos/turkish-gpt2-medium", "experiment": "Exp1", "lr": 2e-05, "epochs": 3, "batch_size": 8,  "weight_decay": 0.01, "test_f1": 0.8937, "test_accuracy": 0.8924},
+    {"architecture": "Decoder (GPT-2)",    "model": "ytu-ce-cosmos/turkish-gpt2-medium", "experiment": "Exp2", "lr": 3e-05, "epochs": 4, "batch_size": 16, "weight_decay": 0.01, "test_f1": 0.9114, "test_accuracy": 0.9112},
+    {"architecture": "Decoder (GPT-2)",    "model": "ytu-ce-cosmos/turkish-gpt2-medium", "experiment": "Exp3", "lr": 5e-05, "epochs": 3, "batch_size": 8,  "weight_decay": 0.01, "test_f1": 0.8945, "test_accuracy": 0.8906},
+    {"architecture": "Enc-Dec (mBART-50)", "model": "facebook/mbart-large-50",           "experiment": "Exp1", "lr": 5e-05, "epochs": 1, "batch_size": 4,  "weight_decay": 0.01, "test_f1": 0.8966, "test_accuracy": 0.8993},
+    {"architecture": "Enc-Dec (mBART-50)", "model": "facebook/mbart-large-50",           "experiment": "Exp2", "lr": 1e-04, "epochs": 2, "batch_size": 4,  "weight_decay": 0.05, "test_f1": 0.8937, "test_accuracy": 0.8931},
+    {"architecture": "Enc-Dec (mBART-50)", "model": "facebook/mbart-large-50",           "experiment": "Exp3", "lr": 3e-05, "epochs": 3, "batch_size": 4,  "weight_decay": 0.01, "test_f1": 0.9117, "test_accuracy": 0.9124}
+  ]
+}
