@@ -1,0 +1,207 @@
+{
+  "_generated_by": "python -c \"import data,json,collections; ...\"  — see _reproduce below",
+  "_reproduce": "from data import load_clean, tokenize; df = load_clean(); Counter(t for txt in df[df.label==L].text for t in tokenize(txt)).most_common(20) for L in (1, 0); length stats from df.char_length / df.word_length, percentiles via pandas .quantile() (linear interpolation).",
+  "_note": "Data files are ISO-8859-9 encoded; reading them as UTF-8 corrupts every Turkish character and shifts all counts. load_raw() handles this.",
+  "dataset": {
+    "raw_rows": 10662,
+    "clean_rows": 10656,
+    "removed_empty_or_punctuation_only": 6,
+    "positive": 5328,
+    "negative": 5328
+  },
+  "length_stats": {
+    "positive": {
+      "chars": {
+        "mean": 138.7,
+        "median": 131,
+        "max": 299
+      },
+      "words": {
+        "mean": 18.7,
+        "median": 18,
+        "p90": 33,
+        "max": 48
+      }
+    },
+    "negative": {
+      "chars": {
+        "mean": 140.8,
+        "median": 132,
+        "max": 299
+      },
+      "words": {
+        "mean": 19.4,
+        "median": 18,
+        "p90": 34,
+        "max": 48
+      }
+    },
+    "p99_words_overall": 42
+  },
+  "top_words": {
+    "positive": [
+      [
+        "bir",
+        4464
+      ],
+      [
+        "film",
+        3384
+      ],
+      [
+        "çok",
+        2096
+      ],
+      [
+        "ve",
+        1710
+      ],
+      [
+        "bu",
+        1693
+      ],
+      [
+        "güzel",
+        1195
+      ],
+      [
+        "iyi",
+        1191
+      ],
+      [
+        "en",
+        1084
+      ],
+      [
+        "filmi",
+        1058
+      ],
+      [
+        "bi",
+        996
+      ],
+      [
+        "ama",
+        926
+      ],
+      [
+        "kadar",
+        713
+      ],
+      [
+        "bence",
+        637
+      ],
+      [
+        "daha",
+        604
+      ],
+      [
+        "de",
+        569
+      ],
+      [
+        "gerçekten",
+        515
+      ],
+      [
+        "harika",
+        498
+      ],
+      [
+        "da",
+        483
+      ],
+      [
+        "filmin",
+        447
+      ],
+      [
+        "kesinlikle",
+        434
+      ]
+    ],
+    "negative": [
+      [
+        "bir",
+        3928
+      ],
+      [
+        "film",
+        2931
+      ],
+      [
+        "bu",
+        2029
+      ],
+      [
+        "çok",
+        1713
+      ],
+      [
+        "ve",
+        1406
+      ],
+      [
+        "ama",
+        1199
+      ],
+      [
+        "filmi",
+        1190
+      ],
+      [
+        "kötü",
+        969
+      ],
+      [
+        "kadar",
+        922
+      ],
+      [
+        "bi",
+        846
+      ],
+      [
+        "daha",
+        683
+      ],
+      [
+        "en",
+        637
+      ],
+      [
+        "ne",
+        634
+      ],
+      [
+        "hiç",
+        609
+      ],
+      [
+        "için",
+        575
+      ],
+      [
+        "de",
+        558
+      ],
+      [
+        "filmin",
+        550
+      ],
+      [
+        "yok",
+        549
+      ],
+      [
+        "iyi",
+        535
+      ],
+      [
+        "bile",
+        515
+      ]
+    ]
+  }
+}
