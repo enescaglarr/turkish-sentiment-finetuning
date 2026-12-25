@@ -1,7 +1,5 @@
 # Turkish Sentiment Architectures — Encoder vs. Decoder vs. Encoder-Decoder
 
-**Live demo:** https://enescaglar.com/#/demo/turkish-sentiment — on my [portfolio](https://enescaglar.com).
-
 Three transformer architecture families — **BERTurk** (encoder-only), **Turkish GPT-2** (decoder-only) and
 **mBART-50** (encoder-decoder) — fine-tuned head-to-head for sentiment classification on Turkish movie reviews,
 plus a Streamlit web app that presents the results and serves a live demo.
